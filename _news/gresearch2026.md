@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded a **G-Research Grant**.
+Awarded a **G-Research Grant for Early Career Researchers**.
